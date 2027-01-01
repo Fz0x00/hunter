@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T13:41:07Z",
+  "updated": "2027-01-01T14:12:47Z",
   "apps": {
     "AFFiNE": {
       "url": "https://github.com/toeverything/AFFiNE/releases/download/v0.27.5/affine-0.27.5-stable-macos-arm64.zip",
@@ -8,12 +8,12 @@
     },
     "Asana": {
       "url": "https://desktop-downloads.asana.com/darwin_universal/prod/latest/Asana.dmg",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "Baidu Netdisk": {
       "url": "https://issuepcdn.baidupcs.com/issue/netdisk/Macguanjia/4.50.1/BaiduNetdisk_mac_bdfc_4.50.1_arm64.dmg",
       "tag": "ver:4.50.1",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "Balena Etcher": {
       "url": "https://github.com/balena-io/etcher/releases/download/v2.1.9/balenaEtcher-darwin-x64-2.1.9.zip",
@@ -31,45 +31,45 @@
       "checked": "2026-11-17T15:11:32Z"
     },
     "Claude": {
-      "url": "https://downloads.claude.ai/releases/darwin/universal/20.10192.1/Claude-b81958af7ad0348194b33c2aca8125a96c00cdf9.zip",
-      "tag": "20.10192.1",
-      "checked": "2026-12-31T13:41:07Z"
+      "url": "https://downloads.claude.ai/releases/darwin/universal/20.12914.0/Claude-c0a659259ee1fa5e00247be63d1a97ab0588ab31.zip",
+      "tag": "20.12914.0",
+      "checked": "2027-01-01T14:12:47Z"
     },
     "ClickUp": {
       "url": "https://desktop.clickup.com/mac",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "DingTalk": {
       "url": "https://dtapp-pub.dingtalk.com/dingtalk-desktop/mac_dmg/Release/DingTalk_v9.0.18-Installer_61232200_universal.dmg",
       "tag": "9.0.18,61232200",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "Discord": {
       "url": "https://discord.com/api/download?platform=osx",
       "tag": "ver:0.0.429",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "Doubao": {
-      "url": "https://lf9-apk.ugapk.cn/package/pc/doubao_client/2043006/doubao_client_webdaoliu_doudi_x64_macos_v2043006_4f69_1798638833.dmg?v=1798638958\u0026filename=doubao_client_77723081494983121777_ext_v2.43.6.dmg",
+      "url": "https://lf9-apk.ugapk.cn/package/pc/doubao_client/2043006/doubao_client_webdaoliu_doudi_x64_macos_v2043006_4f69_1798638833.dmg?v=1798638958\u0026filename=doubao_client_77723081494980122777_ext_v2.43.6.dmg",
       "tag": "ver:2043006",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "Feishu": {
       "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/93c4f342/Feishu-darwin_arm64-8.13.10-signed.dmg",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "Figma Desktop": {
       "url": "https://desktop.figma.com/mac/Figma.zip",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "Framer": {
       "url": "https://updates.framer.com/electron/darwin/arm64/Framer.zip",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "GitHub Desktop": {
       "url": "https://central.github.com/deployments/desktop/desktop/latest/darwin?format=zip",
       "tag": "ver:4.0.1",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "Hyper Terminal": {
       "url": "https://github.com/vercel/hyper/releases/download/v3.4.1/Hyper-3.4.1-mac-x64.zip",
@@ -88,7 +88,7 @@
     },
     "Linear": {
       "url": "https://releases.linear.app/mac",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "Logseq": {
       "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-darwin-x64-2.0.4.zip",
@@ -122,7 +122,7 @@
     },
     "Notion": {
       "url": "https://www.notion.so/desktop/mac/download",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "Obsidian": {
       "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.16.2/Obsidian-1.16.2.dmg",
@@ -136,12 +136,11 @@
     },
     "Postman": {
       "url": "https://dl.pstmn.io/download/latest/osx",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "QQ": {
       "url": "https://qqdl.gtimg.cn/qqfile/QQNTV2/9.9.38/release/0c113845/QQ_7.0.6_261216_01.dmg",
-      "tag": "ver:9.9.38",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "Rancher Desktop": {
       "url": "https://github.com/rancher-sandbox/rancher-desktop/releases/download/v1.25.0/Rancher.Desktop-1.25.0.aarch64.dmg",
@@ -150,7 +149,7 @@
     },
     "Replit": {
       "url": "https://desktop.replit.com/download/mac",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "Rocket.Chat": {
       "url": "https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.20.0/rocketchat-4.20.0-mac.dmg",
@@ -169,22 +168,22 @@
     },
     "Signal": {
       "url": "https://updates.signal.org/desktop/signal-macos-universal-latest.dmg",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "Slack": {
       "url": "https://slack.com/ssb/download-osx-universal",
       "tag": "ver:4.53.304",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "Spotify": {
       "url": "https://download.scdn.co/SpotifyARM64.dmg",
       "tag": "1.3.14.3042",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "Steam": {
       "url": "https://client-update.steamstatic.com/appdmg_osx.zip.984652b88a9737e3f4e77c656d9ffa67d5042c2c",
       "tag": "6.1,1791918634,984652b88a9737e3f4e77c656d9ffa67d5042c2c",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "Tabby": {
       "url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-macos-arm64.dmg",
@@ -204,16 +203,16 @@
     "VS Code": {
       "url": "https://update.code.visualstudio.com/latest/darwin-universal/stable",
       "tag": "ver:1.151.1",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "WeCom": {
       "url": "https://work.weixin.qq.com/wework_admin/commdownload",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "WhatsApp": {
       "url": "https://web.whatsapp.com/desktop/mac_native/release/?version=2.27.1.19\u0026extension=zip\u0026configuration=Release\u0026branch=master\u0026is_buck=true",
       "tag": "27.1.19",
-      "checked": "2026-12-31T13:41:07Z"
+      "checked": "2027-01-01T14:12:47Z"
     },
     "Yakit": {
       "url": "https://github.com/yaklang/yakit/releases/download/v1.4.9-1212/Yakit-1.4.9-1212-darwin-arm64.dmg",
